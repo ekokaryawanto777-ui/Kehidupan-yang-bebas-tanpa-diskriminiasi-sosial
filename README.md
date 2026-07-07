@@ -1,0 +1,1 @@
+# Kehidupan-yang-bebas-tanpa-diskriminiasi-sosial
